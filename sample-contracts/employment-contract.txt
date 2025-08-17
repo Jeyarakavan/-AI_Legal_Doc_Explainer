@@ -1,0 +1,35 @@
+EMPLOYMENT AGREEMENT
+
+This Employment Agreement ("Agreement") is entered into on March 1, 2024 between TechCorp Inc. ("Company") and Sarah Johnson ("Employee").
+
+1. POSITION: Employee is hired as a Senior Software Engineer with the Company.
+
+2. TERM: This Agreement begins on March 15, 2024 and continues until terminated by either party.
+
+3. COMPENSATION: Employee will receive an annual salary of $120,000, paid bi-weekly. Employee is also eligible for performance bonuses up to 20% of base salary.
+
+4. WORK SCHEDULE: Employee will work 40 hours per week, Monday through Friday, 9:00 AM to 6:00 PM. Overtime may be required and will be compensated at 1.5x the hourly rate.
+
+5. BENEFITS: Employee is eligible for health insurance, dental insurance, 401(k) with 4% company match, and 15 days of paid time off per year.
+
+6. CONFIDENTIALITY: Employee agrees to keep all company information confidential during and after employment. This includes trade secrets, client lists, and proprietary technology.
+
+7. NON-COMPETE: Employee agrees not to work for a competitor for 12 months after leaving the Company. This applies to companies in the same industry within 50 miles of the Company's location.
+
+8. INTELLECTUAL PROPERTY: All work created by Employee during employment belongs to the Company. Employee assigns all rights to inventions and intellectual property to the Company.
+
+9. TERMINATION: Either party may terminate this Agreement with 30 days written notice. Company may terminate immediately for cause, including misconduct or poor performance.
+
+10. SEVERANCE: If terminated without cause, Employee will receive 2 weeks of severance pay for each year of service, up to a maximum of 12 weeks.
+
+11. ARBITRATION: Any disputes will be resolved through binding arbitration in accordance with the American Arbitration Association rules.
+
+12. GOVERNING LAW: This Agreement is governed by the laws of New York.
+
+13. ENTIRE AGREEMENT: This Agreement contains the entire understanding between the parties.
+
+SIGNATURES:
+Company: TechCorp Inc.                    Date: March 1, 2024
+By: John Manager, CEO
+
+Employee: Sarah Johnson                   Date: March 1, 2024
